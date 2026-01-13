@@ -1,0 +1,44 @@
+html, body {
+    height: 100%;
+}
+
+body {
+    background-color: #121212;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+header {
+    background: #191970;
+    padding: 20px;
+}
+
+.music-list {
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.controls {
+    margin-top: 30px;
+}
+
+button {
+    padding: 15px 25px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background: #191970;
+    font-weight: bold;
+    color: white ;
+}
+
+button:hover {
+    background: #191970;
+}

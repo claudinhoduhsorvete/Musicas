@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Te amo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🎵 Seu Player de Músicas, linda.</h1>
+    <p>1D meu amor</p>
+</header>
+
+<main class="music-list">
+    <button onclick="playMusic(0)">🎧 Música 1</button>
+    <button onclick="playMusic(1)">🎧 Música 2</button>
+    <button onclick="playMusic(2)">🎧 Música 3</button>
+</main>
+
+<div class="controls">
+    <button onclick="togglePlay()" id="playPauseBtn">▶️ Play</button>
+</div>
+
+<audio id="audioPlayer"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
